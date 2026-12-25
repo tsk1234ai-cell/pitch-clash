@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tsk1234ai-cell.github.io/pitch-clash/sitemap.xml
